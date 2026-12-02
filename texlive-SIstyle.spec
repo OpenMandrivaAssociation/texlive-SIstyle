@@ -1,9 +1,9 @@
 Name:		texlive-SIstyle
 Version:	59682
-Release:	2
+Release:	3
 Summary:	Package to typeset SI units, numbers and angles
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/SIstyle
+URL:		https://ctan.org/pkg/SIstyle
 License:	LPPL
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/sistyle.r%{version}.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/sistyle.doc.r%{version}.tar.xz
